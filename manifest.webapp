@@ -13,6 +13,7 @@
     "name": "Twake Workplace",
     "url": "https://twake.app"
   },
+  "standalone": true,
   "client_url_flag": "mail.embedded-app-url",
   "routes": {
     "/": {

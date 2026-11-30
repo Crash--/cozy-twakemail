@@ -2,7 +2,7 @@
 
 ## What is it
 
-cozy-twakemail is a container app that embeds [Twake Mail](https://github.com/linagora/tmail-flutter) app. It is a very basic app displaying the cozy-bar and an iframe. By leveraging [cozy-external-bridge](https://github.com/cozy/cozy-libs/tree/master/packages/cozy-external-bridge), it allows history syncing from Twake Mail and exposes APIs to Twake Mail.
+cozy-twakemail is the Twake Mail app of the Twake Workplace. Twake Mail runs at its own URL, the `mail.embedded-app-url` flag. This app opens it in its place, never in a frame, a link to `#/bridge/<path>` opening that page; the flagship app opens it in its in-app browser. With standalone apps (`apps.enable-standalone-apps`), the home and the bar open the flag URL directly (`standalone` manifest). Only http(s) URLs are opened.
 
 ## Install
 
